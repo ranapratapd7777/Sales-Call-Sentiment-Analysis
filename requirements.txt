@@ -1,0 +1,11 @@
+streamlit
+openai-whisper
+pyannote.audio
+noisereduce
+librosa
+soundfile
+transformers
+pandas
+torch
+torchaudio
+torchvision
